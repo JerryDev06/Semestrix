@@ -90,8 +90,6 @@ If this saved your semester (or at least made you feel like it might), drop a st
 
 It takes 2 seconds and it means a lot — plus it helps other students find it when they're desperately googling "how to track attendance anna university" at 11pm. 😄
 
-[![GitHub stars](https://img.shields.io/github/stars/JerryDev06/semestrix?style=social)](https://github.com/JerryDev06/semestrix/stargazers)
-
 ---
 
 ## 🙌 Author
