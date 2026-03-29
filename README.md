@@ -82,6 +82,6 @@ Most student tools are either too complex or too generic. Semestrix is built spe
 
 ## 🙌 Author
 
-**Jerry** — [@JerryDev06](https://github.com/JerryDev06)
+**Chris Jericson. R** — [@JerryDev06](https://github.com/JerryDev06)
 
-> *Built during a hackathon. Powered by chai and deadline anxiety.*
+> *Built during a Sem lab exam. Powered by Tea and deadline anxiety.*
