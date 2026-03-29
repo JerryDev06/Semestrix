@@ -49,9 +49,11 @@ Semestrix is a single-page web app built for college students who are tired of j
 
 ## 🚀 How to Run Locally
 
+Make sure you have **Node.js** installed. If not, grab it from [nodejs.org](https://nodejs.org).
+
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/semestrix.git
+git clone https://github.com/JerryDev06/semestrix.git
 
 # Navigate into the project
 cd semestrix
@@ -65,6 +67,8 @@ npm run dev
 
 Open `http://localhost:5173` in your browser and you're good to go.
 
+> No backend. No login. No setup headaches. Just runs.
+
 ---
 
 ## 🏗 Built With
@@ -77,6 +81,16 @@ Open `http://localhost:5173` in your browser and you're good to go.
 ## 📌 Why Semestrix?
 
 Most student tools are either too complex or too generic. Semestrix is built specifically for the Indian college student experience — ₹ budgets, 75% attendance cutoffs, and assignment deadlines that sneak up on you. No login, no backend, no nonsense. Just open it and use it.
+
+---
+
+## ⭐ Support
+
+If this saved your semester (or at least made you feel like it might), drop a star on the repo.
+
+It takes 2 seconds and it means a lot — plus it helps other students find it when they're desperately googling "how to track attendance anna university" at 11pm. 😄
+
+[![GitHub stars](https://img.shields.io/github/stars/JerryDev06/semestrix?style=social)](https://github.com/JerryDev06/semestrix/stargazers)
 
 ---
 
